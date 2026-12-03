@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://tsy3991.github.io/sitemap.xml
+Sitemap: https://tsy3991.github.io/TSY.Microglow-Website/sitemap.xml
+Sitemap: https://tsy3991.github.io/TSY.Microglow-Tools/sitemap.xml
+Sitemap: https://tsy3991.github.io/TSY.Microglow-Learning/sitemap.xml
+Sitemap: https://tsy3991.github.io/amateur-radio-quiz/sitemap.xml
+Sitemap: https://tsy3991.github.io/TSY.Microglow-Games/sitemap.xml
+Sitemap: https://tsy3991.github.io/TSY.Microglow-Creative/sitemap.xml
